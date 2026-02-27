@@ -1,0 +1,139 @@
+name: kodiapp_waldi_new
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.7+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  ### Logging
+  loggy: ^2.0.3
+  flutter_loggy: ^2.0.3
+  cupertino_icons: ^1.0.8
+  sentry_flutter: ^9.14.0
+
+  ### l10n
+  intl: ^0.20.2
+
+  ### State Management
+  bloc: ^9.2.0
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+  equatable: ^2.0.8
+  rxdart: ^0.28.0
+  provider: ^6.1.5
+
+  ### Data
+  drift: ^2.31.0
+  sqlite3_flutter_libs: ^0.6.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  ### Update
+  upgrader: ^12.5.0
+
+  ### Networking
+  dio: ^5.9.1
+  retrofit: ^4.9.2
+  http_parser: ^4.1.2
+  http: ^1.6.0
+
+  ### Code Generation
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.11.0
+
+  ### Device Permission
+  connectivity_plus: ^7.0.0
+  device_info_plus: ^12.3.0
+  permission_handler: ^12.0.1
+  url_launcher: ^6.1.7
+
+  ### Location
+  location: ^8.0.1
+
+  ### UI / Widgets
+  flutter_svprogresshud: ^1.1.0
+  shimmer: ^3.0.0
+  dotted_border: ^3.1.0
+  font_awesome_flutter: ^10.12.0
+  card_swiper: ^3.0.1
+  cached_network_image: ^3.4.1
+  flutter_html: ^3.0.0
+  photo_view: ^0.15.0
+  carousel_slider: ^5.1.2
+  flutter_slidable: ^4.0.3
+  flutter_inappwebview: ^6.1.5
+  multi_dropdown: ^3.1.1
+
+  ### Firebase
+  firebase_core: ^4.4.0
+  firebase_messaging: ^16.1.1
+
+  ### File / PDF / Webview
+  open_filex: ^4.4.0
+  image_picker: ^1.2.1
+  flutter_widget_from_html: ^0.17.1
+  file_picker: ^10.3.10
+  flutter_pdfview: ^1.4.4
+  flutter_cached_pdfview: ^0.4.3
+  flutter_cache_manager: ^3.4.1
+  path_provider: ^2.0.0
+  webview_flutter: ^4.13.1
+  html: ^0.15.6
+  package_info_plus: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.11.1
+  retrofit_generator: ^10.2.3
+  freezed: ^3.2.5
+  json_serializable: ^6.13.0
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "path/to/image.png"
+    background_color: "#ffffff"
+    theme_color: "#000000"
+  windows:
+    generate: true
+    image_path: "path/to/image.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "path/to/image.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/locale/
+    - assets/data/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+        - asset: assets/fonts/Poppins-BoldItalic.ttf
+        - asset: assets/fonts/Poppins-ExtraBold.ttf
+        - asset: assets/fonts/Poppins-ExtraBoldItalic.ttf
+        - asset: assets/fonts/Poppins-Italic.ttf
+        - asset: assets/fonts/Poppins-Light.ttf
+        - asset: assets/fonts/Poppins-LightItalic.ttf
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+        - asset: assets/fonts/Poppins-SemiBoldItalic.ttf
+    # (ajoute les autres familles de fonts comme OpenSans, Raleway, etc. de ton ancien projet)
